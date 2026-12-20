@@ -1,0 +1,1453 @@
+[
+  {
+    "skill": "flow-ssavb",
+    "donor": "lavenues",
+    "role": "style",
+    "requirement": "Build the backing around Solihull pavement swing and the dialogue between piano and bass.",
+    "source": {
+      "genre": {
+        "tempo": "Choose an appropriate tempo for each new track; allow more restrained, energetic or unexpected interpretations within the band's sound",
+        "groove": "Skippy swung alternating offbeat kicks, syncopated bass and human-feeling bounce; vary density, emphasis and rhythmic energy"
+      },
+      "instrument": {
+        "rhythm": [
+          "Swung, skippy UKG/2-step drums with syncopation",
+          "Deep, controlled sub-bass and punchy, clean transients"
+        ],
+        "melody": [
+          "Emotional piano, including deliberately imperfect or lo-fi piano texture when appropriate",
+          "Selective strings, melodic hooks or other fitting instruments; do not require all elements every track"
+        ],
+        "atmosphere": [
+          "Gritty yet intimate Midlands atmosphere, with precise production",
+          "Select scene-specific found sound when musically meaningful: rain, a bus ticket, fruit machine, cheap cables, a car park or newly invented detail; not a checklist"
+        ]
+      },
+      "style": {
+        "mood": "Choose and balance humour, warmth, ordinary frustration, fluorescent catharsis, loneliness, vulnerability and solidarity differently for each track; let it be funny or tender without parody",
+        "arrangement": "Choose an original structure, development, dynamics and arc for the idea; change pacing and instrumentation rather than applying a fixed song template"
+      },
+      "production_level": {
+        "quality": "Deano's precise, competent production: gritty atmosphere can coexist with clean low end and crisp transients; lo-fi piano is a deliberate texture rather than a muddy whole mix",
+        "dynamics": "Choose dynamics to serve each invented story, from intimate pauses to energetic release",
+        "mix": "Clean controlled sub-bass, legible voices when present, punchy drums and purposeful space; characterful textures without accidental clipping or muddy bass"
+      },
+      "wildcard": {
+        "twist": "The model independently invents a fresh, fitting surprise for this track, whether sonic, emotional, rhythmic or narrative; no fixed gag or mandatory gimmick",
+        "musical_device": "Invent and develop a suitable motif, hook, groove variation or sound relationship if it serves the music"
+      },
+      "sound_vibe": "Choose dynamics to serve each invented story, from intimate pauses to energetic release Choose and balance humour, warmth, ordinary frustration, fluorescent catharsis, loneliness, vulnerability and solidarity differently for each track; let it be funny or tender without parody"
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "lavenues",
+    "role": "voice",
+    "requirement": "Cast Baz, Deano or Gaz for an original small West Midlands observation.",
+    "source": {
+      "vocal": {
+        "lead": "Invent an appropriate conversational British West Midlands performance, selecting who leads and how many voices suit this track; never force all three members into every song",
+        "delivery": [
+          "Baz: moody, philosophical, slow spoken-word storytelling with pauses; finds emotional weight in trivial things; avoids forced cheerful rhymes",
+          "Deano: technically meticulous, blunt, precise, dry and sharp-tongued; sonic architect concerned with clean bass and transients",
+          "Gaz: warm, chaotic, energetic hype, affectionate slang and spontaneous ad-libs; can also be vulnerable and sincere",
+          "Let spoken verses, melodic hooks and other deliveries evolve naturally; do not mechanically repeat stock phrases or imitate specific real performers"
+        ],
+        "layers": [
+          "Choose natural harmonies, doubles or restrained ad-libs when they serve the piece",
+          "Members may be absent, solo or interact; preserve distinct personalities"
+        ]
+      },
+      "lyrical_vibe": "Invent an original story, perspective, theme, imagery, delivery and hook suited to the music each generation. Think ordinary events elevated to cinematic significance, grounded in humane West Midlands observation, but the model decides the actual subject. Blend humour and melancholy as appropriate. Do not reuse existing song titles, prewrite fixed lyrics, force catchphrases, food jokes, named places, all three members or any specific scenario into every track. Do not sing these instructions."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "cerebrex",
+    "role": "style",
+    "requirement": "Keep five independent players audible through changing odd subdivisions.",
+    "source": {
+      "genre": {
+        "tempo": "Variable 70–180 BPM according to composition",
+        "groove": "Interlocking rhythmic patterns, syncopation, evolving time signatures and controlled rhythmic disruption"
+      },
+      "instrument": {
+        "rhythm": [
+          "Member 2: rhythm guitar and secondary textures",
+          "Member 3: electric bass and low-frequency synthesis",
+          "Member 4: acoustic and electronic drums"
+        ],
+        "melody": [
+          "Member 1: lead vocals and auxiliary instrumentation",
+          "Member 5: lead guitar, keyboards and melodic synthesis"
+        ],
+        "atmosphere": [
+          "Granular synthesis",
+          "Mechanical soundscapes",
+          "Modulated feedback",
+          "Fractured digital signals",
+          "Organic instrumental resonance"
+        ]
+      },
+      "style": {
+        "mood": "Cerebral, visceral, unpredictable, dystopian and emotionally expansive",
+        "arrangement": "Flexible compositions built around interactions between five independent musical personalities, alternating restraint, complexity, repetition and explosive collective release"
+      },
+      "production_level": {
+        "quality": "Professional hybrid analogue-digital production preserving authentic ensemble performances",
+        "dynamics": "Wide dynamic range with deliberate transitions between minimalism and dense sonic architecture",
+        "mix": "Distinct instrumental separation, articulate low end, spatial depth and selective saturation"
+      },
+      "wildcard": {
+        "twist": "Each member can independently introduce a contrasting musical influence without compromising the collective identity",
+        "musical_device": "A recurring neural-pulse motif that mutates between instruments, rhythmic patterns and vocal interpretations"
+      },
+      "sound_vibe": "Wide dynamic range with deliberate transitions between minimalism and dense sonic architecture Cerebral, visceral, unpredictable, dystopian and emotionally expansive"
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "cerebrex",
+    "role": "voice",
+    "requirement": "Build a recognisable human mind that can fracture into several registers.",
+    "source": {
+      "vocal": {
+        "lead": "Adaptable lead vocalist with expressive range, distinct articulation and no prescribed gender or accent",
+        "delivery": [
+          "Intimate melodic passages",
+          "Rhythmic spoken phrasing",
+          "Commanding anthemic vocals",
+          "Optional controlled distortion and screams"
+        ],
+        "layers": [
+          "Member-led harmonies",
+          "Collective chants",
+          "Countermelodies",
+          "Processed vocal fragments"
+        ]
+      },
+      "lyrical_vibe": "Explore consciousness, artificial intelligence, identity, mortality, fractured reality, societal systems and human absurdity. Permit personal, philosophical, satirical or fictional perspectives. Use vivid imagery, flexible rhyme structures and memorable hooks without requiring every song to follow a continuous science-fiction narrative."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "collider",
+    "role": "style",
+    "requirement": "Translate the accelerator experiment into a precisely timed physical event.",
+    "source": {
+      "genre": {
+        "tempo": "Accelerating from 60 BPM into microscopic rhythmic resolution beyond human perception",
+        "groove": "Counter-rotating rhythmic particles progressively achieving synchronisation before catastrophic collision"
+      },
+      "instrument": {
+        "rhythm": [
+          "Superconducting magnet pulses",
+          "Counter-rotating polyrhythms",
+          "Accelerating particle clicks",
+          "Microscopic granular percussion"
+        ],
+        "melody": [
+          "Spectral synthesis",
+          "Phase-aligned oscillators",
+          "Microtonal harmonic clusters",
+          "An emergent miniature symphony"
+        ],
+        "atmosphere": [
+          "Cryogenic machinery",
+          "Electromagnetic interference",
+          "Detector sonification",
+          "Compressed cosmic evolution",
+          "Vacuum collapse"
+        ]
+      },
+      "style": {
+        "mood": "Scientific precision, unbearable anticipation, miraculous emergence and existential annihilation.",
+        "arrangement": "Thirty seconds of musical DNA rotation, sixty seconds of alignment, then a collision at exactly ninety seconds. Expand the microscopic aftermath into the remainder of the composition."
+      },
+      "production_level": {
+        "quality": "Hyper-detailed experimental laboratory recording with extreme temporal magnification.",
+        "dynamics": "Controlled mechanical repetition develops into absolute phase coherence, catastrophic impact, delicate musical emergence and terminal overload.",
+        "mix": "Simulate a million-slice-per-second acoustic detector through extreme granular subdivision and time stretching. Preserve individual microscopic events. Give the emergent universe its own acoustic space, harmonic laws and vocal identity."
+      },
+      "wildcard": {
+        "twist": "The scientists discover that the collision has created a tiny universe with its own musical culture. Its inhabitants unknowingly compose a song describing the laboratory that created them.",
+        "musical_device": "Reconstruct the original track's DNA inside the miniature universe, but allow it to evolve into an entirely unfamiliar musical genre before extinction."
+      },
+      "sound_vibe": "Controlled mechanical repetition develops into absolute phase coherence, catastrophic impact, delicate musical emergence and terminal overload. Scientific precision, unbearable anticipation, miraculous emergence and existential annihilation."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "collider",
+    "role": "voice",
+    "requirement": "Reveal a finite civilisation through one newly formed voice at the impact.",
+    "source": {
+      "vocal": {
+        "lead": "An emergent latent vocalist whose entire existence occurs inside the fictional collision event.",
+        "delivery": [
+          "00:00-00:30: No conventional singing. Rotate the track's musical DNA through granular vocal fragments, rhythmic chromosomes and spectral permutations.",
+          "00:30-01:30: One full minute of alignment. Opposing musical strands gradually synchronise. Phonemes begin assembling into potential words.",
+          "01:30: Particle collision. Extreme broadband transient followed by microscopic temporal expansion.",
+          "01:30-end: Reveal a tiny, distinct latent universe captured through a fictional high-speed microphone recording one million slices per second. A vocalist emerges, discovers existence and experiences an entire civilisation's lifespan before violent universal collapse."
+        ],
+        "layers": [
+          "Dispassionate CERN-inspired laboratory announcements",
+          "Unformed vocal particles",
+          "A microscopic civilisation's collective choir",
+          "Rapidly evolving generations of the same latent voice"
+        ]
+      },
+      "lyrical_vibe": "Begin outside the experiment with sparse clinical observations. After collision, transfer narrative ownership entirely to the inhabitants of the microscopic universe. The emergent vocalist must progress through discovery, identity, community, technological advancement, cosmological understanding and impending extinction. Each section introduces a new evolutionary event. The civilisation gradually realises that its universe is the temporary consequence of someone else's experiment. Its final vocal expression is interrupted mid-phoneme by the destruction of its physical reality. Avoid generic space imagery and repetitive choruses. The narrative itself must evolve as rapidly as the universe containing it."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "sympohnizia",
+    "role": "style",
+    "requirement": "Make an adaptable score from counterpoint and a modern low pulse.",
+    "source": {
+      "genre": {
+        "tempo": "Select BPM and metre to suit the fusion, allowing both intimate melodic passages and energetic release.",
+        "groove": "Choose an individual rhythmic signature: straight, swung, syncopated, broken, half-time or a hybrid. Create interaction between pitched patterns and percussion."
+      },
+      "instrument": {
+        "rhythm": [
+          "Select electronic, acoustic or hybrid percussion and a complementary bass palette",
+          "Develop a recognisable groove through syncopation, humanised timing and rhythmic interplay",
+          "Use pitched sounds as percussion where musically appropriate"
+        ],
+        "melody": [
+          "Choose a lead timbre from violin, cello, piano, harp, woodwind, guitar, synth, tuned percussion or another expressive instrument",
+          "Create an original, memorable theme that survives changes in harmony, rhythm and instrumentation",
+          "Use melodic sequencing, counterpoint, arpeggiation and instrumental call-and-response"
+        ],
+        "atmosphere": [
+          "Design an individual spatial signature",
+          "Explore natural resonance, synthetic ambience, granular details, atmospheric swells or restrained field textures",
+          "Contrast intimate foreground detail with panoramic depth"
+        ]
+      },
+      "style": {
+        "mood": "Select a distinctive emotional arc: bittersweet euphoria, yearning, reinvention, nostalgia, defiant liberation, wonder or catharsis. Let conflicting emotions coexist and evolve.",
+        "arrangement": "Establish an instrumental motif. Develop tension through changing density, counter-melodies and vocal fragments. Alternate intimacy, momentum and release. Use instrumental refrains, breakdowns and extended transitions. Transform motifs instead of copying sections. Avoid compulsory verse-chorus structures or identical drops. Make the final climax feel earned."
+      },
+      "production_level": {
+        "quality": "Immersive, polished and emotionally articulate production suited to the selected genres.",
+        "dynamics": "Create consequential contrasts between sparse, intimate material and expansive ensemble passages. Use silence, decay and withheld percussion to make the return of energy meaningful.",
+        "mix": "Maintain controlled bass, clear melodies, distinct layers and space around vocals. Select saturation, reverb, stereo movement and sidechain processing to suit the musical identity."
+      },
+      "wildcard": {
+        "twist": "Introduce one coherent surprise unique to the track, such as an unusual instrumental pairing, unexpected rhythmic transition, contrasting musical heritage or harmonic departure.",
+        "musical_device": "Select a technique such as thematic inversion, rhythmic displacement, modulation, reharmonisation, suspended resolution, metric transformation or gradual ensemble expansion."
+      },
+      "sound_vibe": "Create consequential contrasts between sparse, intimate material and expansive ensemble passages. Use silence, decay and withheld percussion to make the return of energy meaningful. Select a distinctive emotional arc: bittersweet euphoria, yearning, reinvention, nostalgia, defiant liberation, wonder or catharsis. Let conflicting emotions coexist and evolve."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "sympohnizia",
+    "role": "voice",
+    "requirement": "Use a lyrical soloist as an additional melodic line with space around its words.",
+    "source": {
+      "vocal": {
+        "lead": "Select an expressive voice suited to the fusion. Use it as a melodic instrument, not a narrator.",
+        "delivery": [
+          "Intimate fragments, recurring melodic hooks and selective sustained phrases",
+          "Transform delivery from restraint to emotional conviction",
+          "Leave extended instrumental-only passages between vocal appearances"
+        ],
+        "layers": [
+          "Selective harmonies, doubles, octave reinforcement and distant echoes",
+          "Avoid constant backing vocals, filler ad-libs and excessive ornamentation"
+        ]
+      },
+      "lyrical_vibe": "Generate the core phrasing from the individual title and emotional arc. Leave substantial breathing room and let instruments carry the musical narrative."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "sigil",
+    "role": "style",
+    "requirement": "Treat time manipulation as the musical material while preserving the selected source tradition.",
+    "source": {
+      "genre": {
+        "tempo": "Choose source BPM and metre naturally. Decide whether to slow the whole performance, retain its tempo while shifting pitch, or alternate normal and screwed time.",
+        "groove": "Preserve the source genre's rhythmic character. Introduce displaced repeats, cut-ups, stutters, stretched accents, syncopated gaps or half-time illusions in sympathy with its pulse."
+      },
+      "instrument": {
+        "rhythm": [
+          "Select drums, percussion and bass appropriate to the source genre, from live ensembles to electronic programming.",
+          "For instrumental processing, choose between chopped drum breaks, repeated impacts, resampled bass, tape stops, rhythmic edits and stretched percussion.",
+          "Keep an intelligible rhythmic anchor beneath even radical manipulation."
+        ],
+        "melody": [
+          "Choose instruments authentic to the genre.",
+          "For instrumental manipulation, isolate motifs, chord attacks, resonant tails or ensemble phrases for pitch shifting, half-speed sampling, reversal and rhythmic reassembly.",
+          "Preserve recognisable harmonic relationships or deliberately transform them through coherent reharmonisation."
+        ],
+        "atmosphere": [
+          "Choose a distinct spatial identity.",
+          "Explore time-stretched resonance, decelerating tape, spectral smearing, grain, gated reverb, distant echoes and degraded sample textures as optional colours."
+        ]
+      },
+      "style": {
+        "mood": "Determine mood independently of the manipulation. Euphoria, sensuality, humour, menace, tenderness, melancholy and aggression are equally valid.",
+        "arrangement": "Establish a credible source-genre motif. Introduce manipulation gradually, abruptly or immediately. Alternate original material with warped responses, time displacement and transformed refrains. Vary edits by section and leave breathing room."
+      },
+      "production_level": {
+        "quality": "Intentional resampling aesthetics and detailed, genre-appropriate production. Fidelity can range from damaged tape to pristine digital editing.",
+        "dynamics": "Select a manipulation intensity from subtle to radical and evolve it throughout the track. Balance instability against continuity, saturation against clarity, and repetition against development.",
+        "mix": "Manage overlapping low registers, pitch-shift artefacts, transients and bass resonance. Keep chosen motifs audible. Treat grit, clipping, bit depth, stereo width and reverb as deliberate aesthetic decisions."
+      },
+      "wildcard": {
+        "twist": "Transform a surprising sound from the source genre into a secondary hook.",
+        "musical_device": "Choose one signature edit: displaced loop, cascading pitch, cross-speed dialogue, suspended beat, microchopped phrase or decelerating cadence. Develop it across the track."
+      },
+      "sound_vibe": "Select a manipulation intensity from subtle to radical and evolve it throughout the track. Balance instability against continuity, saturation against clarity, and repetition against development. Determine mood independently of the manipulation. Euphoria, sensuality, humour, menace, tenderness, melancholy and aggression are equally valid."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "sigil",
+    "role": "voice",
+    "requirement": "Give a source-native performer intentional rhythmic edits without obliterating the words.",
+    "source": {
+      "vocal": {
+        "lead": "Select a singer, rapper, ensemble or spoken voice. Match register, accent, language and delivery to the source genre.",
+        "delivery": [
+          "Select VOCAL, INSTRUMENTAL or BOTH as the dominant manipulation route for this track.",
+          "For VOCAL or BOTH, explore deep pitched-down voices, spectral formant shifts, eerie pitched-up doubles, slowed phrases, chopped syllables and witch-house-style vocal shadows.",
+          "For INSTRUMENTAL, retain natural vocal expression against the transformed instrumental bed. Allow selected tracks to be fully instrumental."
+        ],
+        "layers": [
+          "Select clean or contrasting registers.",
+          "Use isolated doubles, delayed fragments, ghost harmonies, reversed tails or octave shadows selectively."
+        ]
+      },
+      "lyrical_vibe": "Derive lyrics from the concept and chosen route; allow fragments, instrumental responses and vocal absence."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "tapehaze",
+    "role": "style",
+    "requirement": "Preserve the slow worn-tape pulse and negative space independently of language.",
+    "source": {
+      "genre": {
+        "tempo": "Choose 45-80 BPM or a convincing half-time equivalent. Maintain a deliberate, suspended pulse even during melodic peaks.",
+        "groove": "Sparse, languid drums, soft bass movement and humanised timing. Leave long gaps between accents. No compulsory dance drop."
+      },
+      "instrument": {
+        "rhythm": [
+          "Muted kick, brushed or distant snare, restrained percussion, deep rounded bass and occasional half-time accents.",
+          "If instrumental manipulation is selected, use slowed breaks, displaced hits, tape drag and sparse rhythmic repeats."
+        ],
+        "melody": [
+          "Clean or lightly overdriven electric guitar, sustained bass notes, muted piano and optional hazy synth textures.",
+          "Build a distinct pop motif from economical melodic phrases and bittersweet chord movement.",
+          "Resample guitar, keyboard or orchestral motifs into warped melodic responses where appropriate."
+        ],
+        "atmosphere": [
+          "Close-room intimacy, amplifier hum, soft tape grain, nocturnal ambience and long natural decays.",
+          "Choose between warm analog haze, icy digital space, spectral textures and delicate shoegaze density."
+        ]
+      },
+      "style": {
+        "mood": "Choose an individual emotion: quiet longing, exhausted affection, numbness, gentle hope, private joy or unresolved tension. Keep expression understated.",
+        "arrangement": "Begin with a slow, exposed instrumental motif or breathy pickup. Introduce a fragmented vocal idea and leave instrumental answers between phrases. Develop a compact melodic refrain through harmony and texture rather than a big energy jump. Allow extended instrumental passages, restrained climaxes and unresolved or fading endings."
+      },
+      "production_level": {
+        "quality": "Intimate, detailed and emotionally convincing; choose between rough bedroom recording and refined Korean indie-pop production.",
+        "dynamics": "Preserve silence, breath and small changes in instrumental density. Let restrained moments feel meaningful.",
+        "mix": "Keep vocals close but softened, bass controlled and guitars spacious. Use gentle saturation, selective sidechain, natural decay and deliberate pitch-shift artefacts. Avoid aggressive vocal brightness."
+      },
+      "wildcard": {
+        "twist": "Select a single tiny sound from the performance and turn it into a recurring ghost motif, such as a breath, guitar harmonic or fractured chord.",
+        "musical_device": "Choose selective half-speed resampling, cross-register vocal dialogue, reverse tails or a quietly displaced instrumental refrain."
+      },
+      "sound_vibe": "Preserve silence, breath and small changes in instrumental density. Let restrained moments feel meaningful. Choose an individual emotion: quiet longing, exhausted affection, numbness, gentle hope, private joy or unresolved tension. Keep expression understated."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "tapehaze",
+    "role": "voice",
+    "requirement": "Keep Korean-led mumble singing articulate through timing and tone.",
+    "source": {
+      "vocal": {
+        "lead": "Mandatory intimate, mumbled vocals. Choose a soloist, duet or small vocal ensemble. Use breathy, close-miked delivery, blurred consonants, soft murmurs, trailing syllables and understated melodic contours.",
+        "delivery": [
+          "Keep verses hushed and conversational, hovering between singing and mumbling.",
+          "Make refrains melodic and memorable without switching to belting or crisp theatrical enunciation.",
+          "Select vocal chopping, instrumental chopping or both. Where vocals are altered, use lowered pitch, formant shadows, half-speed syllables and eerie pitched-up reflections."
+        ],
+        "layers": [
+          "Whispered doubles, fragile unison stacks, soft Korean-pop harmonies and distant octave shadows.",
+          "Allow fragments to dissolve into breath, reverb and instrumental melody."
+        ]
+      },
+      "lyrical_vibe": "Derive original Korean-language or Korean-led bilingual lyrics from the generated title and concept. Follow the companion vocal architecture for mumbling, sparse phrasing and breathing room."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "cathedral",
+    "role": "style",
+    "requirement": "Build a nocturnal vaulted room around velvet electric keys and low sub.",
+    "source": {
+      "genre": {
+        "tempo": "45-75 BPM or equivalent half-time pulse. Use languid swing, half-speed textures and suspended rhythmic movement.",
+        "groove": "Seductive late-night pocket with deep sub-bass, soft syncopated kicks, distant rimshots, delicate hi-hats and deliberate empty space."
+      },
+      "instrument": {
+        "rhythm": [
+          "Warm 808 sub, soft kick, finger snaps, rim clicks and sparse percussion.",
+          "Choose stretched drum tails, displaced repeats, decelerating hits and chopped half-time accents."
+        ],
+        "melody": [
+          "Velvet electric piano, dark Rhodes chords, detuned grand piano, sinuous sub-bass, spectral synth pads and optional distant chamber strings.",
+          "Use minor ninths, major sevenths, suspended harmonies and chromatic voice-leading to create seductive harmonic tension.",
+          "Add distant bells, reversed keys and half-speed motifs."
+        ],
+        "atmosphere": [
+          "Candlelit intimacy, velvet darkness, cathedral-scale reverb, misty analog resonance and nocturnal ambience.",
+          "Optional harpsichord and chamber touches for baroque elegance."
+        ]
+      },
+      "style": {
+        "mood": "Vampiric sensuality, forbidden desire, eternal solitude, dangerous tenderness, intoxicating elegance or nocturnal melancholy. Darkly romantic rather than violent or theatrical.",
+        "arrangement": "Establish dark chords and an intimate R&B pulse. Introduce improvised murmur, then instrumental responses. Evolve motifs through harmony, spectral doubles and chops. Build tension through bass and suspension, not loudness. Allow long instrumental stretches and a dissolving ending."
+      },
+      "production_level": {
+        "quality": "Luxurious dark R&B with witch-house degradation.",
+        "dynamics": "Restrained, hypnotic energy. Alternate submerged intimacy with brief expansive harmonic swells. Preserve silence and long decays.",
+        "mix": "Deep controlled sub-bass, soft transients, warm keys, wide spectral harmonies and a close but partially submerged male voice. Use dark formants, selective low-pass filtering, tape saturation and long reverb."
+      },
+      "wildcard": {
+        "twist": "Transform a spontaneous breath, murmur or resonant chord into a recurring spectral hook.",
+        "musical_device": "Choose cross-speed vocal dialogue, a reversed Rhodes motif, suspended chromatic harmony or a disintegrating murmur loop."
+      },
+      "sound_vibe": "Restrained, hypnotic energy. Alternate submerged intimacy with brief expansive harmonic swells. Preserve silence and long decays. Vampiric sensuality, forbidden desire, eternal solitude, dangerous tenderness, intoxicating elegance or nocturnal melancholy. Darkly romantic rather than violent or theatrical."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "cathedral",
+    "role": "voice",
+    "requirement": "Protect the wordless male performance from any competing lyric donor.",
+    "source": {
+      "vocal": {
+        "lead": "Mandatory low male non-lexical mumble singing. Choose husky baritone, low tenor or bass-baritone. Generate spontaneous, genuinely unintelligible murmurs through breath and melody. No written lyrics, discernible words, scripted gibberish or intelligible language.",
+        "delivery": [
+          "Improvise swallowed syllables, blurred vowels, intimate mouth sounds and almost whispered melodic gestures directly in the audio performance.",
+          "Use sensual R&B slides, K-pop contours and fragile falsetto.",
+          "Never generate coherent lyrics and obscure them afterwards. The voice must originate as non-lexical sound.",
+          "Choose vocal chopping, instrumental chopping or both. Explore deep pitch shifts, dark formants, half-speed murmurs and spectral high-register doubles."
+        ],
+        "layers": [
+          "Velvet-low harmonies, breathy doubles, shadowy unisons and ethereal falsetto reflections.",
+          "Turn spontaneous fragments into recurring melodic hooks through resampling, never through written syllable sequences."
+        ]
+      },
+      "lyrical_vibe": "NO LYRICS. Bypass ghostwriting where supported. Leave lyric fields empty. Generate spontaneous non-lexical male vocal improvisation during audio generation. No written gibberish, phonetic scripts, fabricated language, intelligible words or sung instructions."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "polymeter",
+    "role": "style",
+    "requirement": "Give each instrumental line a distinct clock while keeping an audible shared reference.",
+    "source": {
+      "genre": {
+        "tempo": "Choose reference pulse, local beat groups, polytempo, metric modulation and free-time gestures.",
+        "groove": "Build simultaneous contrasting cycles such as 3, 4, 5, 7, 9, 11 or unequal additive groupings. Use cross-rhythms, shifting accents, displaced phrase starts, swung subdivisions and deliberate phase drift. Do not make every layer obey one repeating bar."
+      },
+      "instrument": {
+        "rhythm": [
+          "Select genre-appropriate percussion and bass. Assign contrasting repeating or evolving rhythmic cells to separate voices.",
+          "Choose independent cycle lengths, subdivision ratios and accent maps. Explore 3:2, 4:3, 5:4, 7:5 or other musical relationships without requiring any particular ratio.",
+          "Use additive meter, syncopated rests, hocketing, phase displacement, polymeter and occasional free-time passages."
+        ],
+        "melody": [
+          "Select genre-native instruments, each with its own contour, phrase length, accents and entry.",
+          "Develop counterpoint, interlocking motifs, displaced ostinatos, staggered resolutions and contrasting harmonic rhythms.",
+          "Change one cycle independently while others continue. Let shared melodic motifs migrate between different meters and local tempos."
+        ],
+        "atmosphere": [
+          "Choose textures, ambience and recording character appropriate to the selected fusion.",
+          "Allow drones, sustained notes, environmental sound and silence to bridge independent rhythmic layers."
+        ]
+      },
+      "style": {
+        "mood": "Choose any mood and emotional arc.",
+        "arrangement": "Establish motifs and simultaneous timelines. Change cycles, accents and tempos independently. Allow convergence, divergence, suspension and free time; no fixed song form."
+      },
+      "production_level": {
+        "quality": "Genre-native and musically articulate production. Rhythmic relationships must remain audible.",
+        "dynamics": "Vary rhythmic density, degree of alignment, tempo contrast and number of concurrent cycles. Give listeners space to perceive individual patterns before complicating them.",
+        "mix": "Separate rhythmic voices through timbre, register, articulation and spatial placement. Keep transients and melodic contours distinct; avoid masking intricate subdivisions."
+      },
+      "wildcard": {
+        "twist": "Give an unexpected sound its own recurring rhythmic cycle.",
+        "musical_device": "Select a metric pivot, phase-shifting motif, nonmatching phrase cycle or gradual tempo convergence. Develop it into an audible structural transformation."
+      },
+      "sound_vibe": "Vary rhythmic density, degree of alignment, tempo contrast and number of concurrent cycles. Give listeners space to perceive individual patterns before complicating them. Choose any mood and emotional arc."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "polymeter",
+    "role": "voice",
+    "requirement": "Treat the singer as an independent rhythmic clock with natural speech stress.",
+    "source": {
+      "vocal": {
+        "lead": "Choose complementary voice, accent and language. Give vocals independent phrasing and accents.",
+        "delivery": [
+          "Let vocal phrases cross barlines, begin offbeat, extend over accompaniment changes and leave unexpected gaps.",
+          "Choose syncopation, additive syllabic groups, elastic rubato, double/half-time or counter-rhythmic phrasing. Keep natural prosody and melody.",
+          "Allow independent vocal cycles to drift against instrumental patterns and meet them at meaningful intersections."
+        ],
+        "layers": [
+          "Staggered answers, canons, unequal harmonies or contrasting speech rhythms.",
+          "Avoid making every vocal layer follow the same meter."
+        ]
+      },
+      "lyrical_vibe": "Preserve natural diction and hooks."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "voidKpop",
+    "role": "style",
+    "requirement": "Keep the void palette dark even at peak energy.",
+    "source": {
+      "genre": {
+        "tempo": "58-96 BPM or heavy half-time drag. Never switch into upbeat dance tempo or euphoric festival drops.",
+        "groove": "Cavernous sub-bass hits, metallic snare cracks, eerie negative space, and cold syncopated tension."
+      },
+      "instrument": {
+        "rhythm": [
+          "Monolithic 808 sub-bass",
+          "Scrape-metallic snares",
+          "Distant industrial kicks",
+          "Zero cheerful handclaps or bright dance hi-hats"
+        ],
+        "melody": [
+          "Obsidian synth drones",
+          "Cold detuned bells",
+          "Distorted sub-octave piano",
+          "Bowed bass harmonics"
+        ],
+        "atmosphere": [
+          "Black-ice reverberation",
+          "Subterranean wind",
+          "Sub-zero analog hiss"
+        ]
+      },
+      "style": {
+        "mood": "Absolute void, obsidian grief, cold detachment, and menacing elegance. Never turn hopeful, bright, or upbeat.",
+        "arrangement": "Open in cavernous sub-pressure, build through stark Korean motifs and metallic percussion, and sink deeper into the void without any bright major-key release."
+      },
+      "production_level": {
+        "quality": "Sculpted ultra-dark modern Korean electronic production with crushing low end.",
+        "dynamics": "Oppressive silence broken by tectonic sub impacts and razor-cold hooks.",
+        "mix": "Roll off cheerful upper sparkle; carve deep sub-bass, dry center vocal threat, and vast dark tails."
+      },
+      "wildcard": {
+        "twist": "Mute all percussion into dead vacuum before a single sub-octave Korean whisper drops the floor out.",
+        "musical_device": "Downward pitch-sagging cadence on the final beat of every refrain so tension never resolves upward."
+      },
+      "sound_vibe": "Oppressive silence broken by tectonic sub impacts and razor-cold hooks. Absolute void, obsidian grief, cold detachment, and menacing elegance. Never turn hopeful, bright, or upbeat."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "voidKpop",
+    "role": "voice",
+    "requirement": "Give a Korean-led singer melodic precision without a cheerful lift.",
+    "source": {
+      "vocal": {
+        "lead": "Korean-led dark vocalist (icy mezzo, hollow tenor, or shadowed baritone). Intimate threat, numbness, and stark melodic hooks without bright idol cheer.",
+        "delivery": [
+          "Keep every melody in minor, Phrygian, or Locrian shadow",
+          "Zero bubbly phrasing, bright major-key lifts, or cheerful hype ad-libs",
+          "Alternate cold whispered Korean verses with stark, resonant void refrains"
+        ],
+        "layers": [
+          "Detuned octave shadows",
+          "Submerged choir swells",
+          "Pitched-down Korean echoes"
+        ]
+      },
+      "lyrical_vibe": "Write stark Korean-led dark void lyrics. Never use upbeat tropes, bright imagery, or cheerful resolutions."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "antitropeAnime",
+    "role": "style",
+    "requirement": "Keep the opening-title rush but undermine the expected payoff.",
+    "source": {
+      "genre": {
+        "tempo": "Dynamic 105-168 BPM with sudden dramatic half-time pivots.",
+        "groove": "Punchy, unexpected rhythmic turns; never standard glossy hyper-bright arcade jingles."
+      },
+      "instrument": {
+        "rhythm": [
+          "Genre-agnostic drums matching the chosen odd fusion",
+          "Springy bubblegum bassline mutated through gritty or odd-meter percussion"
+        ],
+        "melody": [
+          "Sticky bubblegum hook carried by unexpected non-neon instruments (brass, harpsichord, fuzz cello, acoustic guitar, or boxy FM keys)"
+        ],
+        "atmosphere": [
+          "Tape-warmth realism instead of glossy neon arcade sheen",
+          "Abrupt broadcast cut into the long title outro"
+        ]
+      },
+      "style": {
+        "mood": "Wry, bittersweet, unexpectedly earnest, and playfully subversive of anime OP tropes.",
+        "arrangement": "Cold-open teaser -> deceptive TV-size OP sprint -> quirky mid-bridge plot twist -> final bubblegum chorus -> conveniently long, hyper-specific light-novel title outro."
+      },
+      "production_level": {
+        "quality": "Tactile, characterful production avoiding sterile hyper-bright J-pop gloss.",
+        "dynamics": "Tight dramatic cuts, sudden pauses before the hook, and a dry abrupt ending card.",
+        "mix": "Forward natural voice, crunchy mid-range instruments, zero sugary high-end sheen."
+      },
+      "wildcard": {
+        "twist": "End the track with an absurdly specific, conveniently long anime episode title delivered cleanly as the music collapses.",
+        "musical_device": "Modulate the bubblegum hook unexpectedly through a grimy or classical chord turnaround right before the title outro."
+      },
+      "sound_vibe": "Tight dramatic cuts, sudden pauses before the hook, and a dry abrupt ending card. Wry, bittersweet, unexpectedly earnest, and playfully subversive of anime OP tropes."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "antitropeAnime",
+    "role": "voice",
+    "requirement": "Direct a sincere, grounded bilingual lead with an extravagant title ending.",
+    "source": {
+      "vocal": {
+        "lead": "Grounded, quirky, or deadpan-sincere vocalist—explicitly NO bright neon sparkling squeaky anime idol voice or saccharine cheer.",
+        "delivery": [
+          "Language split MUST be ~80% Japanese, ~10% English, ~10% seamless melded Japanese-English hybrid lines",
+          "Deliver sugary bubblegum hooks with dry grit, strange poise, or raw humanity",
+          "Close the song with an absurdly, conveniently long anime episode / light-novel title outro"
+        ],
+        "layers": [
+          "Unison gang-hum harmonies",
+          "Dry spoken title-card outro",
+          "Unexpected counterpoint backing"
+        ]
+      },
+      "lyrical_vibe": "80% Japanese, 10% English, 10% melded JP-EN lines. End with a ridiculously long anime title outro."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "corruptedCd",
+    "role": "style",
+    "requirement": "Make a compact disc misread a real musical phrase after ten clean seconds.",
+    "source": {
+      "genre": {
+        "tempo": "Stable source BPM for 00:00-00:10, followed by progressive timing skips, locked-groove loops, and speed decay.",
+        "groove": "Intact human pocket for 10 seconds, then fractured by sudden 1/32 CD buffer repeats and skipped frames."
+      },
+      "instrument": {
+        "rhythm": [
+          "Clean groove for 10s, then progressive jitter, frame drops, and recursive click-loops"
+        ],
+        "melody": [
+          "Clean motif for 10s, then bit-crushed phase tearing and stuck-laser harmonic freezes"
+        ],
+        "atmosphere": [
+          "Optical drive spin-up",
+          "Subtle laser-seek clicks",
+          "Progressive CRC failure static"
+        ]
+      },
+      "style": {
+        "mood": "Nostalgic clarity turning into clinical digital illness and helpless physical decay.",
+        "arrangement": "Strict 10-second disease timer: 00:00-00:10 sounds completely fine, then progressive autoimmune corruption escalates ONLY within the infected scope until total collapse."
+      },
+      "production_level": {
+        "quality": "Pristine 16-bit/44.1kHz CD fidelity during the first 10s, decaying into harsh digital read-error artifacts.",
+        "dynamics": "Normal dynamic curve for 10s, then sudden digital zero-crossings and violent skip bursts.",
+        "mix": "Maintain crystal clarity at 00:00-00:10 so the post-10s autoimmune collapse hits hard."
+      },
+      "wildcard": {
+        "twist": "A physical scratch at 00:10.00 locks one tiny 80ms sliver of audio and mutates it until system collapse.",
+        "musical_device": "Timed 10-second autoimmune response: pristine first 10 seconds, escalating frame-loss thereafter."
+      },
+      "sound_vibe": "Normal dynamic curve for 10s, then sudden digital zero-crossings and violent skip bursts. Nostalgic clarity turning into clinical digital illness and helpless physical decay."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "corruptedCd",
+    "role": "voice",
+    "requirement": "Keep one singer recognisable across the read failure.",
+    "source": {
+      "vocal": {
+        "lead": "Adaptable vocalist who sounds completely clean from 00:00 to 00:10 before optical read errors splice, freeze, and corrupt their delivery.",
+        "delivery": [
+          "00:00-00:10: Completely normal, uncorrupted performance",
+          "00:10+: Autoimmune checksum errors trigger laser skips, syllable loops, pitch-glide dropouts, and digital silence gaps"
+        ],
+        "layers": [
+          "Ghost pre-read echoes",
+          "Scratched-track click transients",
+          "Corrupted vocal buffer shards"
+        ]
+      },
+      "lyrical_vibe": "Clean coherent singing for the first 10 seconds, fracturing into skipped syllables, repeated buffers, and cut-off endings after 00:10."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "tutorialcore",
+    "role": "style",
+    "requirement": "Turn screen-recording sounds into a sincere late-night pulse.",
+    "source": {
+      "genre": {
+        "tempo": "110-132 BPM steady screen-recorder pulse.",
+        "groove": "Crisp step-sequenced hi-hats, soft FM basslines, and mouse-click percussive accents."
+      },
+      "instrument": {
+        "rhythm": [
+          "Crisp 2000s drum-machine snaps",
+          "Mechanical keyboard & mouse clicks as percussion"
+        ],
+        "melody": [
+          "Glassy FM electric piano",
+          "Unpretentious square-wave pads",
+          "Warm Juno-style arps"
+        ],
+        "atmosphere": [
+          "CRT fan hum",
+          "MP3 compression sheen",
+          "2AM bedroom quiet"
+        ]
+      },
+      "style": {
+        "mood": "Hyper-sincere nostalgia, lonely midnight focus, and fragile digital comfort.",
+        "arrangement": "Start with a clean 4-bar desktop loop, layer spoken steps, bloom into a warm melodic chorus, then sign off abruptly."
+      },
+      "production_level": {
+        "quality": "Clean early-web digital audio with intentional 128kbps texture.",
+        "dynamics": "Gentle builds without aggressive drops.",
+        "mix": "Focused mid-range voice, bright nostalgic keys, tight warm bass."
+      },
+      "wildcard": {
+        "twist": "A subtle Windows-like notification chime becomes the main harmonic pivot note.",
+        "musical_device": "Typing cadence locked to 16th-note subdivisions before melting into half-time pads."
+      },
+      "sound_vibe": "Gentle builds without aggressive drops. Hyper-sincere nostalgia, lonely midnight focus, and fragile digital comfort."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "tutorialcore",
+    "role": "voice",
+    "requirement": "Cast a headset instructor whose helpful explanation becomes revealing.",
+    "source": {
+      "vocal": {
+        "lead": "Dry, close-miked cheap-headset voice alternating calm how-to phrasing with tender sung refrains.",
+        "delivery": [
+          "Spoken tutorial steps over clean synth loops",
+          "Gradually shift from detached software tips into earnest late-night vulnerability"
+        ],
+        "layers": [
+          "Soft vocoder doubles",
+          "Low-bitrate harmonic hum"
+        ]
+      },
+      "lyrical_vibe": "Begin like a calm late-night software/life tutorial, then reveal the real human emotion underneath."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "microOpera",
+    "role": "style",
+    "requirement": "Compress a theatrical event into a few acoustic gestures.",
+    "source": {
+      "genre": {
+        "tempo": "Elastic rubato 55-110 BPM.",
+        "groove": "Breath-driven phrasing punctuated by crisp acoustic clicks and deep resonant pizzicato."
+      },
+      "instrument": {
+        "rhythm": [
+          "Pizzicato cello",
+          "Woodblock & bow-tap percussion",
+          "Subtle microsound clicks"
+        ],
+        "melody": [
+          "Solo violin",
+          "Prepared grand piano",
+          "Clarinet & contrabass harmonics"
+        ],
+        "atmosphere": [
+          "Intimate concert hall air",
+          "Resonant piano pedal sustain"
+        ]
+      },
+      "style": {
+        "mood": "Theatrical restraint, tragicomic tension, and fragile grandeur.",
+        "arrangement": "Overture silence -> dry recitative -> tight chamber duet -> sudden aria climax -> hushed blackout."
+      },
+      "production_level": {
+        "quality": "Naturalistic boutique classical capture with surgical electronic micro-details.",
+        "dynamics": "Extreme dynamic contrast between near-silence and full vocal resonance.",
+        "mix": "Wide natural stage depth, zero harsh compression."
+      },
+      "wildcard": {
+        "twist": "A page-turn and chair creak anchor an odd 5/4 pizzicato ostinato.",
+        "musical_device": "Suspended diminished chord held across silence before a sudden key shift."
+      },
+      "sound_vibe": "Extreme dynamic contrast between near-silence and full vocal resonance. Theatrical restraint, tragicomic tension, and fragile grandeur."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "microOpera",
+    "role": "voice",
+    "requirement": "Give a compact one-act scene to a trained dramatic singer.",
+    "source": {
+      "vocal": {
+        "lead": "Expressive classical/chamber soloist moving from dry conversational recitative to controlled operatic bloom.",
+        "delivery": [
+          "Sparse dramatic pauses",
+          "Unaccompanied single-note holds before ensemble entry"
+        ],
+        "layers": [
+          "Two-voice chamber counterpoint",
+          "Distant hall reflections"
+        ]
+      },
+      "lyrical_vibe": "Write concise, dramatic theatrical dialogue or an intimate one-act monologue with room for long instrumental breaths."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "dubSubStation",
+    "role": "style",
+    "requirement": "Let physical desk mutes and tape returns play the arrangement.",
+    "source": {
+      "genre": {
+        "tempo": "68-82 BPM (or 136-142 BPM half-time stepper).",
+        "groove": "One-drop drum pocket with elastic syncopated skanks and sudden channel mutes."
+      },
+      "instrument": {
+        "rhythm": [
+          "Deep warm electric bass / sine sub",
+          "Crisp rimshot & spring-reverbed snare",
+          "Melodica & skank guitar"
+        ],
+        "melody": [
+          "Reverb-drenched horns",
+          "Warm organ bubble",
+          "Tape-warped melodica hooks"
+        ],
+        "atmosphere": [
+          "Spring tank thunder",
+          "Analog console hiss",
+          "Vinyl crackle"
+        ]
+      },
+      "style": {
+        "mood": "Hypnotic, meditative, heavy, and spacious.",
+        "arrangement": "Console-mixing performance: mute drums for 4 bars, slam spring reverb on snare, bring bass back alone, let echoes paint the space."
+      },
+      "production_level": {
+        "quality": "Warm 1970s-inspired analog tape dub console aesthetics.",
+        "dynamics": "Sudden drop-outs and thunderous low-end re-entries.",
+        "mix": "Massive round sub-bass, snappy spring highs, wide stereo tape throws."
+      },
+      "wildcard": {
+        "twist": "Self-oscillating tape delay sweeps up into a harmonic drone while the bass drops out.",
+        "musical_device": "8-bar channel-mute rotation isolating one instrument per bar."
+      },
+      "sound_vibe": "Sudden drop-outs and thunderous low-end re-entries. Hypnotic, meditative, heavy, and spacious."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "dubSubStation",
+    "role": "voice",
+    "requirement": "Leave deliberate spaces for a resonant singer’s delay throws.",
+    "source": {
+      "vocal": {
+        "lead": "Warm, grounded voice entering only in selective bursts before dissolving into tape echo.",
+        "delivery": [
+          "Drop single lines on offbeats and mute the dry mic into delay",
+          "Leave 60-75% instrumental dub space"
+        ],
+        "layers": [
+          "Cascading 3/8 tape feedback",
+          "Pitched harmonic sighs"
+        ]
+      },
+      "lyrical_vibe": "Sparse, resonant dub mantras designed to trail off into long tape delays."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "phaseGamelan",
+    "role": "style",
+    "requirement": "Make two bronze interlocks phase apart and meet over a gong.",
+    "source": {
+      "genre": {
+        "tempo": "Two independent local pulses drifting by ~3% across cycles.",
+        "groove": "Fast interlocking kotekan-style hockets over slow resonant gong anchors."
+      },
+      "instrument": {
+        "rhythm": [
+          "Bronze kettles",
+          "Tuned bamboo slats",
+          "Deep resonant hand gongs",
+          "Subtle organic frame drums"
+        ],
+        "melody": [
+          "Shimmering metallophones",
+          "Wooden marimba",
+          "Pelog-inspired non-Western intervals"
+        ],
+        "atmosphere": [
+          "Open courtyard air",
+          "Long metallic overtone shimmer"
+        ]
+      },
+      "style": {
+        "mood": "Hypnotic, luminous, ritualistic, and mathematically serene.",
+        "arrangement": "Start with one crisp cell, double it into a second drifting tempo, watch new phantom melodies emerge as patterns cross, then lock on a final gong."
+      },
+      "production_level": {
+        "quality": "Pristine acoustic percussion capture with wide natural decay.",
+        "dynamics": "Gradual hypnotic intensification via density rather than volume.",
+        "mix": "Hard-panned interlocking pairs, centered deep gongs, shimmering upper overtones."
+      },
+      "wildcard": {
+        "twist": "A subtle low sine wave tunes directly to the beating interference frequency of two bronze bells.",
+        "musical_device": "Gradual 1-beat phase shift every 8 cycles until unison returns."
+      },
+      "sound_vibe": "Gradual hypnotic intensification via density rather than volume. Hypnotic, luminous, ritualistic, and mathematically serene."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "phaseGamelan",
+    "role": "voice",
+    "requirement": "Use unadorned singers as a tuned interlock.",
+    "source": {
+      "vocal": {
+        "lead": "Pure, unadorned ensemble voices functioning as tuned bells inside the phase lattice.",
+        "delivery": [
+          "Short rhythmic syllables hocketed between two voices",
+          "Slow sustained vowel drones over rapid metallic patterns"
+        ],
+        "layers": [
+          "2-part canon drifting out of unison",
+          "Low gong-like throat resonance"
+        ]
+      },
+      "lyrical_vibe": "Short, resonant cyclical phrases built for interlocking hockets and phase canons."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "slackerAntifolk",
+    "role": "style",
+    "requirement": "Preserve amateur timing and the sudden unfinished cadence.",
+    "source": {
+      "genre": {
+        "tempo": "Lax 92-124 BPM with human speed wobble.",
+        "groove": "Loose acoustic strums, sloppy tambourine, and quirky cheap-keyboard drum presets."
+      },
+      "instrument": {
+        "rhythm": [
+          "Tapping on guitar body",
+          "Cheesy toy-keyboard bossa preset",
+          "Brushed snare"
+        ],
+        "melody": [
+          "Detuned acoustic guitar",
+          "Melodica",
+          "Wobbly Casio organ"
+        ],
+        "atmosphere": [
+          "Living room carpet acoustics",
+          "Chair squeaks",
+          "4-track cassette hiss"
+        ]
+      },
+      "style": {
+        "mood": "Self-deprecating, observant, funny, and unexpectedly tender.",
+        "arrangement": "Abrupt false start -> rambling charming verse -> dead-simple catchy hook -> sudden quiet acoustic ending."
+      },
+      "production_level": {
+        "quality": "Authentic 4-track bedroom tape charm.",
+        "dynamics": "Intimate, casual, unforced.",
+        "mix": "Dry close vocal right in front of slightly messy acoustic strumming."
+      },
+      "wildcard": {
+        "twist": "A toy-keyboard demo beat accidentally kicks on for four bars mid-verse and stays in the song.",
+        "musical_device": "Deliberately abrupt mid-sentence ending on an unresolved IV chord."
+      },
+      "sound_vibe": "Intimate, casual, unforced. Self-deprecating, observant, funny, and unexpectedly tender."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "slackerAntifolk",
+    "role": "voice",
+    "requirement": "Find affection and embarrassment in an untrained storyteller.",
+    "source": {
+      "vocal": {
+        "lead": "Untrained, super-charismatic conversational narrator who laughs half a syllable offbeat and refuses melodrama.",
+        "delivery": [
+          "Talk-sing through crowded observational verses",
+          "Hit surprisingly catchy, crooked 2-line refrains"
+        ],
+        "layers": [
+          "Off-key friend harmony on the last line",
+          "Room-mic chatter"
+        ]
+      },
+      "lyrical_vibe": "Write sharp, funny, hyper-specific everyday storytelling with irregular meter and sudden emotional honesty."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "glassVocalChoir",
+    "role": "style",
+    "requirement": "Capture a twelve-part spatial hocket, with a physical acoustic substitute when voices are disabled.",
+    "source": {
+      "genre": {
+        "tempo": "76-126 BPM.",
+        "groove": "Crisp consonant clicks, breath-snare transients, and interlocking sung pulses with zero drums or synths."
+      },
+      "instrument": {
+        "rhythm": [
+          "Vocal clicks",
+          "Lip pops",
+          "Inhaled breath snares",
+          "Chest-thump vocal kicks"
+        ],
+        "melody": [
+          "Humming pads",
+          "Plucked 'dm/bm' vocal bass",
+          "Bells imitated via pure falsetto overtones"
+        ],
+        "atmosphere": [
+          "Intimate multi-mic vocal booth blended with cathedral choir shimmer"
+        ]
+      },
+      "style": {
+        "mood": "Luminous, uncanny, hyper-human, and architecturally intricate.",
+        "arrangement": "Begin with a single vocal pulse, stack bass and chord clusters voice by voice, soar into a dense 12-part harmonic tower, then peel back to one dry breath."
+      },
+      "production_level": {
+        "quality": "Ultra-clean multi-tracked vocal production with lush spatial panning.",
+        "dynamics": "Whispered breath pulses blooming into breathtaking full-choir swells.",
+        "mix": "Pan rhythmic mouth clicks wide, anchor chest bass dead center, float harmonies overhead."
+      },
+      "wildcard": {
+        "twist": "A pitched inhaled gasp functions as a reversed cymbal swell before each harmony change.",
+        "musical_device": "Cross-panning vocal hocket creating a stereo ping-pong arpeggio purely from voices."
+      },
+      "sound_vibe": "Whispered breath pulses blooming into breathtaking full-choir swells. Luminous, uncanny, hyper-human, and architecturally intricate."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "glassVocalChoir",
+    "role": "voice",
+    "requirement": "Keep one human focal point in a wall of unaccompanied voices.",
+    "source": {
+      "vocal": {
+        "lead": "Pure human lead voice suspended inside an intricate wall of multi-tracked vocal instruments.",
+        "delivery": [
+          "Strict zero-instrument rule: every bass, pad, pluck, and hit must originate from human voices",
+          "Contrast agile syllable clicks with glass-clear sustained harmonics"
+        ],
+        "layers": [
+          "Sub-octave bass vocals",
+          "Close-interval soprano clusters",
+          "Granular breath pads"
+        ]
+      },
+      "lyrical_vibe": "Combine sparse poetic lead lines with rhythmic vocal-instrument syllables and wordless cluster drones."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "hyperJazzFunk",
+    "role": "style",
+    "requirement": "Keep an elastic seven-to-four pivot and the snap of a tightly rehearsed band.",
+    "source": {
+      "genre": {
+        "tempo": "96-134 BPM with tight pocket transitions.",
+        "groove": "Elastic 7/8 + 4/4 metric pivots, ghost-noted drums, and syncopated slap-bass counterpoint."
+      },
+      "instrument": {
+        "rhythm": [
+          "Crisp dry funk snare",
+          "Virtuosic ghost-noted hi-hat",
+          "Rubbery slap & fingerstyle bass"
+        ],
+        "melody": [
+          "Fender Rhodes & clavinet",
+          "Punchy brass section stabs",
+          "Harmonic guitar comps"
+        ],
+        "atmosphere": [
+          "Punchy 1970s-meets-modern dry live studio room"
+        ]
+      },
+      "style": {
+        "mood": "Kinetic, brainy, joyful, and razor-sharp.",
+        "arrangement": "Tight odd-meter intro riff -> slick pocket verse -> modulating chorus -> blistering Rhodes/horn trade -> crisp unison hit ending."
+      },
+      "production_level": {
+        "quality": "Punchy, dry, ultra-articulate live fusion engineering.",
+        "dynamics": "Stop-on-a-dime ensemble breaks and explosive horn/bass drops.",
+        "mix": "Dry punchy drums, woody articulate bass, bright crisp clavinet and brass separation."
+      },
+      "wildcard": {
+        "twist": "Shift the groove from 7/8 into straight 4/4 solely on the chorus so the release feels massive.",
+        "musical_device": "Metric modulation bridging verse bassline into double-time horn unison."
+      },
+      "sound_vibe": "Stop-on-a-dime ensemble breaks and explosive horn/bass drops. Kinetic, brainy, joyful, and razor-sharp."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "hyperJazzFunk",
+    "role": "voice",
+    "requirement": "Protect a nimble lead’s diction through angular chords.",
+    "source": {
+      "vocal": {
+        "lead": "Nimble melismatic vocalist riding complex chord changes with effortless rhythmic pocket.",
+        "delivery": [
+          "Lock vocal phrases onto horn stabs, then float across barlines",
+          "Use crisp percussive phrasing and warm soulful runs"
+        ],
+        "layers": [
+          "Tight 4-part jazz-chord backing stacks",
+          "Call-and-response horn/vocal trades"
+        ]
+      },
+      "lyrical_vibe": "Clever, rhythmic, musically locked soul phrasing that rides complex horn and bass cues."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "vaporMall1994",
+    "role": "style",
+    "requirement": "Recreate the decaying public-address ambience of a mostly empty 1994 shopping centre.",
+    "source": {
+      "genre": {
+        "tempo": "58-82 BPM dragged down ~20% from 1990s library tempos.",
+        "groove": "Hazy, smeared gated drums and lazy swung lounge bass."
+      },
+      "instrument": {
+        "rhythm": [
+          "Gated 90s drum machine",
+          "Muted slap bass",
+          "Soft shaker loops"
+        ],
+        "melody": [
+          "Glassy DX7 electric piano",
+          "Breathy tenor saxophone",
+          "Cheap plastic brass pads"
+        ],
+        "atmosphere": [
+          "Indoor fountain splash",
+          "Escalator hum",
+          "VHS tracking flutter"
+        ]
+      },
+      "style": {
+        "mood": "Surreal nostalgia, empty late-night atrium calm, and bittersweet consumer dreams.",
+        "arrangement": "Fade in through atrium fountain ambience -> loop warm slowed lounge chords -> drop into warped sax refrain -> drift out on VHS snow."
+      },
+      "production_level": {
+        "quality": "Intentional VHS tape wow/flutter and lush digital atrium reverb.",
+        "dynamics": "Hypnotic, even, floating drift.",
+        "mix": "Roll off harsh highs for warm plastic tape nostalgia; soak snare and sax in marble hall reverb."
+      },
+      "wildcard": {
+        "twist": "A subtle 2-tone store PA chime triggers a temporary tape speed drop.",
+        "musical_device": "Slowed-down 4-bar chord loop repeating with shifting high-pass filter sweeps."
+      },
+      "sound_vibe": "Hypnotic, even, floating drift. Surreal nostalgia, empty late-night atrium calm, and bittersweet consumer dreams."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "vaporMall1994",
+    "role": "voice",
+    "requirement": "Separate a slowed crooner from a practical intercom announcer.",
+    "source": {
+      "vocal": {
+        "lead": "Syrupy pitched-down lounge vocalist paired with calm, detached late-hour mall PA announcements.",
+        "delivery": [
+          "Slowed, hazy vocal loops",
+          "Dry low-pass intercom chimes and distant spoken fragments"
+        ],
+        "layers": [
+          "Detuned chorus harmonies",
+          "Fountain-atrium delay tails"
+        ]
+      },
+      "lyrical_vibe": "Calm, surreal fragments evoking closed department stores, pastel skies, and fading commercials."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "brutalistFoley",
+    "role": "style",
+    "requirement": "Turn mechanical movement across concrete and steel into a playable array.",
+    "source": {
+      "genre": {
+        "tempo": "Mechanical 90-138 BPM punctuated by irregular mechanical pauses.",
+        "groove": "Polyrhythmic found-object grooves forged from turnstile clicks, pneumatic hisses, and steel beams."
+      },
+      "instrument": {
+        "rhythm": [
+          "Subway turnstiles",
+          "Hydraulic door slams",
+          "Rhythmic water-pipe knocks",
+          "Resonant sub-thumps"
+        ],
+        "melody": [
+          "Bowed bridge cables",
+          "Tuned ventilation-duct drones",
+          "Metallic harmonic chimes"
+        ],
+        "atmosphere": [
+          "Cavernous concrete parking deck",
+          "Fluorescent ballast buzz"
+        ]
+      },
+      "style": {
+        "mood": "Cold, monumental, rhythmic, and oddly hypnotic.",
+        "arrangement": "Isolate one mechanical click -> layer tuned duct drone -> lock all architectural foley into an unexpected groove -> strip back to fluorescent hum."
+      },
+      "production_level": {
+        "quality": "Hyper-detailed tactile foley capture with surgical sub reinforcement.",
+        "dynamics": "Stark contrasts between razor-dry close clicks and vast concrete decay.",
+        "mix": "Pinpoint transient separation, deep controlled structural sub."
+      },
+      "wildcard": {
+        "twist": "A building elevator chime acts as the sole tonal resolution at the final bar.",
+        "musical_device": "Accelerating mechanical ratchet transforming into a steady techno pulse."
+      },
+      "sound_vibe": "Stark contrasts between razor-dry close clicks and vast concrete decay. Cold, monumental, rhythmic, and oddly hypnotic."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "brutalistFoley",
+    "role": "voice",
+    "requirement": "Make a dry human observer count time against the architecture.",
+    "source": {
+      "vocal": {
+        "lead": "Deadpan, close-miked dry voice delivering crisp rhythmic telemetry or terse clipped refrains.",
+        "delivery": [
+          "Zero theatrical screaming—cold, rhythmic, surgical articulation",
+          "Interlock spoken words directly inside mechanical gaps"
+        ],
+        "layers": [
+          "Concrete stairwell delay bounces",
+          "Low sub-octave unison"
+        ]
+      },
+      "lyrical_vibe": "Spare architectural observations and terse rhythmic mantras locked into mechanical spaces."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "brokenMelodicDnb",
+    "role": "style",
+    "requirement": "Separate high-speed sliced breaks from a slow harmonic horizon.",
+    "source": {
+      "genre": {
+        "tempo": "170-176 BPM breakbeats over 85 BPM harmonic rhythm.",
+        "groove": "Intricate ghost-snare breakbeat chops floating against long lyrical string phrases."
+      },
+      "instrument": {
+        "rhythm": [
+          "Chopped vintage breakbeats",
+          "Warm rolling Reese/sine sub-bass",
+          "Crisp tambourine shuffles"
+        ],
+        "melody": [
+          "Acoustic concert harp",
+          "Lyrical solo cello",
+          "Lush shimmering liquid pads"
+        ],
+        "atmosphere": [
+          "Rain-washed dawn air",
+          "Lush stereo tape delay"
+        ]
+      },
+      "style": {
+        "mood": "Exhilarating, wistful, forward-rushing, and luminous.",
+        "arrangement": "Open with solo harp and cello -> tease filtered breakbeat -> drop full rolling sub and chopped breaks -> serene half-time breakdown -> soaring final sprint."
+      },
+      "production_level": {
+        "quality": "Crisp modern liquid DnB punch with organic acoustic warmth.",
+        "dynamics": "Thrilling filter sweeps and weightless drum dropouts.",
+        "mix": "Clean sub under snappy break transients; wide harp and vocals."
+      },
+      "wildcard": {
+        "twist": "Reverse the harp arpeggio into a pre-drop suction pull.",
+        "musical_device": "Half-time acoustic bridge dropping suddenly back into full-speed sliced breaks."
+      },
+      "sound_vibe": "Thrilling filter sweeps and weightless drum dropouts. Exhilarating, wistful, forward-rushing, and luminous."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "brokenMelodicDnb",
+    "role": "voice",
+    "requirement": "Let an unhurried melody float above a racing subdivision.",
+    "source": {
+      "vocal": {
+        "lead": "Weightless, effortless voice singing at half-time poise while drums sprint underneath.",
+        "delivery": [
+          "Long clear phrases gliding over rapid percussion",
+          "Chopped vocal echoes answering acoustic harp plucks"
+        ],
+        "layers": [
+          "Airy octave doubles",
+          "Soft ambient pads"
+        ]
+      },
+      "lyrical_vibe": "Flowing, unhurried lines floating calmly over fast breakbeats."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "acidCounterpoint",
+    "role": "style",
+    "requirement": "Make two sliding resonant lines behave like a strict little canon.",
+    "source": {
+      "genre": {
+        "tempo": "124-136 BPM.",
+        "groove": "Crisp 808-style drum-machine snaps locking underneath two interlocking 16th-note resonant sliding bass lines."
+      },
+      "instrument": {
+        "rhythm": [
+          "Snap-sharp electro claps & cowbell",
+          "Tight dry kick",
+          "Crisp closed hats"
+        ],
+        "melody": [
+          "Dual resonant 303-style acid lines in strict counterpoint",
+          "Harpsichord-like FM plucks"
+        ],
+        "atmosphere": [
+          "Dry hardware studio clarity",
+          "Subtle plate reverb"
+        ]
+      },
+      "style": {
+        "mood": "Playful, cerebral, electric, and relentless.",
+        "arrangement": "State theme A on dry 303 -> enter inverted theme B -> slam electro drums -> modulate resonance up -> tight baroque cadence end."
+      },
+      "production_level": {
+        "quality": "Razor-clean hardware electro mix.",
+        "dynamics": "Filter cutoff & resonance sweeps acting as orchestration.",
+        "mix": "Two acid lines panned slightly left/right; punchy centered drums."
+      },
+      "wildcard": {
+        "twist": "Flip the main 303 motif upside-down (melodic inversion) at the climax.",
+        "musical_device": "Canon at the fifth between vocal motif and resonant bassline."
+      },
+      "sound_vibe": "Filter cutoff & resonance sweeps acting as orchestration. Playful, cerebral, electric, and relentless."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "acidCounterpoint",
+    "role": "voice",
+    "requirement": "Build a clear third melodic line that can imitate the two moving figures.",
+    "source": {
+      "vocal": {
+        "lead": "Clean, rhythmic vocalist treating short sung motifs as a third contrapuntal voice.",
+        "delivery": [
+          "Staccato syllable phrases trading bars with the squelch lines",
+          "Occasional inverted melodic canons"
+        ],
+        "layers": [
+          "Hard-panned call-and-response doubles"
+        ]
+      },
+      "lyrical_vibe": "Short, crisp rhythmic phrases structured like a playful two-voice canon."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "sleepParalysis",
+    "role": "style",
+    "requirement": "Make a small clock and unstable held pitches suggest a half-awake room.",
+    "source": {
+      "genre": {
+        "tempo": "50-66 BPM heartbeat pulse or timeless drift.",
+        "groove": "Slow muffled heartbeat sub-thumps and irregular wind-up music-box ticks."
+      },
+      "instrument": {
+        "rhythm": [
+          "Muffled sub-heartbeat",
+          "Clockwork music-box escapement clicks"
+        ],
+        "melody": [
+          "Slowing wind-up music box",
+          "Warm detuned organ drones",
+          "Glass harmonics"
+        ],
+        "atmosphere": [
+          "3AM bedroom air",
+          "Distant radiator hum",
+          "Tape-warped dream haze"
+        ]
+      },
+      "style": {
+        "mood": "Uncanny stillness, twilight vulnerability, and hypnotic suspension.",
+        "arrangement": "Open on lone ticking music box -> swell warm uneasy drone -> whisper fragments -> brief lucid harmonic glow -> wind-down stop."
+      },
+      "production_level": {
+        "quality": "Intimate binaural-style whisper capture with deep enveloping ambient drones.",
+        "dynamics": "Ultra-delicate swells without sudden harsh loud jumps.",
+        "mix": "Intimate centered breath, wide swirling drone halo, soft low heartbeat."
+      },
+      "wildcard": {
+        "twist": "The wind-up music box physically runs out of tension and slows to a halt near the end.",
+        "musical_device": "Microtonal pitch drift across sustained organ chords."
+      },
+      "sound_vibe": "Ultra-delicate swells without sudden harsh loud jumps. Uncanny stillness, twilight vulnerability, and hypnotic suspension."
+    }
+  },
+  {
+    "skill": "flow-ssavb",
+    "donor": "sleepParalysis",
+    "role": "voice",
+    "requirement": "Make a half-awake whisper turn briefly into a childhood melody.",
+    "source": {
+      "vocal": {
+        "lead": "Fragile, half-asleep close whisper drifting between murmured fragments and soft hummed lullaby outlines.",
+        "delivery": [
+          "Paused mid-breath",
+          "Sudden eerie clarity for three words before drifting back into haze"
+        ],
+        "layers": [
+          "Pitched-down shadow hum",
+          "Reversed breath echoes"
+        ]
+      },
+      "lyrical_vibe": "Fragmented, half-waking dream impressions delivered as soft whispered bursts."
+    }
+  }
+]
